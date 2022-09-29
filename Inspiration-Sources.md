@@ -1,5 +1,9 @@
 # Art Style
 [Kurzgesagt](https://kurzgesagt.org/)
+Netflix Shows 
+- Bee and Puppycat
+- Headspace Guide to Sleep
+
 
 # Game Design
 [Wordle](https://www.nytimes.com/games/wordle/index.html)
