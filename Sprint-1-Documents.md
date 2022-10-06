@@ -1,0 +1,13 @@
+## Links to documents we created in Sprint 1 before we add them to the repo. 
+
+Color scheme ideas - https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266_utulsa_edu/Efb0MwSss01JtmHxcCKuGJgBaKiTcDV7FU4wHm93gNFThw?e=XvNYiT 
+
+Sprint 1 Report - https://univoftulsa-my.sharepoint.com/:w:/g/personal/kaj4873_utulsa_edu/Ebh-RuMtE0RBuBC6SY7v8HsB8JhuqRzAJ9kC04Aj3G0gpA?e=9G9I28 
+
+Style Guide - https://univoftulsa-my.sharepoint.com/:w:/g/personal/kaj4873_utulsa_edu/EWL6A7DJfzBLlRMVxfQPmKQB6gBJex_hq1DKP4Fd7IK49A?e=85e4jA 
+
+Architecture diagram - https://app.diagrams.net/#Hcs-utulsa%2FWake-Up-RPG%2Fmain%2FWakeUpRPG.drawio 
+
+
+
+
