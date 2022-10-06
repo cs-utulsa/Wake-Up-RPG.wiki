@@ -8,6 +8,8 @@ Style Guide - https://univoftulsa-my.sharepoint.com/:w:/g/personal/kaj4873_utuls
 
 Architecture diagram - https://app.diagrams.net/#Hcs-utulsa%2FWake-Up-RPG%2Fmain%2FWakeUpRPG.drawio 
 
+Narration Outline - https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266_utulsa_edu/EceQu0LPoFdOvMm2h6eY-WYBC7fG-zPaNSN89TMUG73D0Q?e=wnA8DY
+
 
 
 
