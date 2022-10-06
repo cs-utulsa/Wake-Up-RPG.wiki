@@ -1,6 +1,7 @@
 # Zhiyong Lu
 
 # Emily Mathew
+Front End Experience. Java, C, Assembly Code, SQL, HTML, CSS 
 
 # Aidan Pohl
 
