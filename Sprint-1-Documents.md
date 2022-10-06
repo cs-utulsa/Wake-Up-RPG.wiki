@@ -1,4 +1,4 @@
-## Links to documents we created in Sprint 1 before we add them to the repo. 
+_**Links to documents we created in Sprint 1 before we add them to the repo.**_ 
 
 Color scheme ideas - https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266_utulsa_edu/Efb0MwSss01JtmHxcCKuGJgBaKiTcDV7FU4wHm93gNFThw?e=XvNYiT 
 
