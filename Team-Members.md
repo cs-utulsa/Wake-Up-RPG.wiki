@@ -4,6 +4,7 @@
 Front End Experience. Java, C, Assembly Code, SQL, HTML, CSS 
 
 # Aidan Pohl
+Back End Experience. Java, JavaScript, Assebly, C, C#, Python, Unity, CS Major.
 
 # Kami Jurenka (Product Owner)
 
