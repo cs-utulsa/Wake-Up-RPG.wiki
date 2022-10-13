@@ -10,6 +10,8 @@ Architecture diagram - https://app.diagrams.net/#Hcs-utulsa%2FWake-Up-RPG%2Fmain
 
 Narration Outline - https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266_utulsa_edu/EceQu0LPoFdOvMm2h6eY-WYBC7fG-zPaNSN89TMUG73D0Q?e=wnA8DY
 
+Sprint 1 Presentation (accessible until Nov 12)- https://univoftulsa-my.sharepoint.com/:p:/g/personal/kaj4873_utulsa_edu/EWc2qPCAf0lGl64Hu5ONOUEBAASMn63KrpNo00QIh5mKxg?e=V9wH8l 
+
 
 
 
