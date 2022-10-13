@@ -12,6 +12,7 @@ Narration Outline - https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266
 
 Sprint 1 Presentation (accessible until Nov 12)- https://univoftulsa-my.sharepoint.com/:p:/g/personal/kaj4873_utulsa_edu/EWc2qPCAf0lGl64Hu5ONOUEBAASMn63KrpNo00QIh5mKxg?e=V9wH8l 
 
+User personas - https://univoftulsa-my.sharepoint.com/:w:/g/personal/jes4280_utulsa_edu/Ed-SJfI5H49Mjq_Sk53KVLUBt98JZu_IPrRF_oc7z3cLdA?e=TFxPwE
 
 
 
