@@ -11,5 +11,6 @@ Back End Experience. Java, JavaScript, Assebly, C, C#, Python, Unity, CS Major.
 Front End Experience. Java, Java Script, C#. Unity and 3Ds Max. CSG and Art Major - Design focused.
 
 # Josh Sutton
+Front End Experience. Java, C#, Unity, Blender, 3Ds Max. CSG Major
 
 # Brennan Gillespie 
