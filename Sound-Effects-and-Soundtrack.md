@@ -33,3 +33,23 @@ https://freesound.org/people/Beetlemuse/sounds/614898/
 metallic parts
 
  https://freesound.org/people/gokalp_gonen/sounds/640557/
+
+spooky music
+
+https://freesound.org/people/Migfus20/sounds/646483/
+
+find object 
+
+https://freesound.org/people/Leszek_Szary/sounds/171579/
+
+Arcade music  
+
+https://freesound.org/people/joshuaempyre/sounds/251461/
+
+winning
+
+Arcade music  
+
+losing
+
+https://freesound.org/people/Smukey9/sounds/415376/
