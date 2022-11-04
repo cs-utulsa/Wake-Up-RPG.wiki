@@ -2,6 +2,9 @@
 ## Sprint Report: 
 [Sprint 2 Report](https://univoftulsa-my.sharepoint.com/:w:/g/personal/emm0266_utulsa_edu/EScdpg9InldIvLMIuHIYLEcB5CmCsElLfghQHSO5fRwVzA?e=QntvFE) 
 
+## Presentation: 
+[Sprint 2 Presentation](https://univoftulsa-my.sharepoint.com/:p:/g/personal/emm0266_utulsa_edu/Ed_MpPJ3JcRPsD0XrbDHobgBWXCkuhYXqlXsP80ENrJZHg?e=i1mcJ3)
+
 ## Overall Task Breakdown: 
 We created a more detailed backlog and assigned personnel, priority, and estimated time. 
  
