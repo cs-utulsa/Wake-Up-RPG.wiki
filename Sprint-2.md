@@ -15,7 +15,7 @@ We created a more detailed backlog and assigned personnel, priority, and estimat
 ## Productivity Tracker: 
 We created an excel sheet for each member to track their hours by task, see their total hours done on the sprint, and check how that matched up with the expected hours.  
 
-[Productivity tracker](https://univoftulsa-my.sharepoint.com/:x:/g/personal/emm0266_utulsa_edu/ERAOq68ruHpEtO2o7cC1SmcBgCuVtFTXuEFa_WFbekCYPA?e=EKhqbx) 
+[Productivity tracker](https://univoftulsa-my.sharepoint.com/:x:/g/personal/emm0266_utulsa_edu/ERAOq68ruHpEtO2o7cC1SmcBIZ8d3_lpGkrXARUDwuqn1w?e=FSZKle) 
 
 # All Other Documents
 ## Narration Outline: 
