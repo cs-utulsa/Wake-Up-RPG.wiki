@@ -67,4 +67,10 @@ piano background music 3
 
 https://freesound.org/people/Migfus20/sounds/625056/
 
+soundscape 1
 
+https://freesound.org/people/InspectorJ/sounds/353032/
+
+soundscape 2
+
+https://freesound.org/people/InspectorJ/sounds/353501/
