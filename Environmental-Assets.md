@@ -26,3 +26,5 @@ Narration:
 * Frozen birds screen again 
 * Pan to a books that says “Fundamentals of magical engineering”, “Advanced Alchemy”, “Foundations of Spellbinding, Theory and Practice” 
 * Shows Calendar on Fridge with the month of May. X’s on the calendar are crossed through all of the days leading up to the 14th with the 15th being marked as graduation day, implying that the morning that the world froze was supposed to be the first day of the rest of their lives. 
+
+Rain Texture Used: https://pluspng.com/png-118806.html
