@@ -78,3 +78,7 @@ https://freesound.org/people/InspectorJ/sounds/353501/
 click
 
 https://freesound.org/people/malle99/sounds/384187/
+
+Optimistic background music
+
+https://freesound.org/people/tictac9/sounds/527770/
