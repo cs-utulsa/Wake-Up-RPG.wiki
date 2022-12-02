@@ -74,3 +74,7 @@ https://freesound.org/people/InspectorJ/sounds/353032/
 soundscape 2
 
 https://freesound.org/people/InspectorJ/sounds/353501/
+
+click
+
+https://freesound.org/people/malle99/sounds/384187/
