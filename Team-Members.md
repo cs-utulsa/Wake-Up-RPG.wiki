@@ -14,3 +14,5 @@ Front End Experience. Java, Java Script, C#. Unity and 3Ds Max. CSG and Art Majo
 Front End Experience. Java, C#, Unity, Blender, 3Ds Max. CSG Major
 
 # Brennan Gillespie 
+
+# Pilar Carrera Monterde
