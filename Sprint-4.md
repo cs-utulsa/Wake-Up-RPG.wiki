@@ -42,8 +42,7 @@ More Days
 
 2. Environments - (Ticket counter, Arcade background (2), Crossroad with 4 streets visible to go down 
 
-3. Mini-game assets - (Claw machine base, Claw, Mystery bags of prizes, Winning bag) 
+3. Mini-game assets - (Claw machine base, Claw, Mystery bags of prizes, Winning bag, Radio)
 
-Radio 
 * Day 3 script - 1/23
 * Day 2 audio picked out - 1/21
