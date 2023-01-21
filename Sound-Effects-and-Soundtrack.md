@@ -86,3 +86,87 @@ https://freesound.org/people/tictac9/sounds/527770/
 Robot Talk 1
 
 https://freesound.org/people/freedomfightervictor/sounds/390531/
+
+Robot Talk 2
+
+https://freesound.org/people/MATRIXXX_/sounds/658263/
+
+Robot Talk 3
+
+https://freesound.org/people/MATRIXXX_/sounds/658264/
+
+Robot Talk 4
+
+https://freesound.org/people/MATRIXXX_/sounds/658265/
+
+Item pickup
+
+https://freesound.org/people/TreasureSounds/sounds/332629/
+
+Videogame music 1
+
+https://freesound.org/people/SintelV/sounds/669553/
+
+Videogame music 2
+
+https://freesound.org/people/SintelV/sounds/669543/
+
+Radio
+
+https://freesound.org/people/E_Vice/sounds/255801/
+
+New message
+
+https://freesound.org/people/Thoribass/sounds/254819/
+
+Console working
+
+https://freesound.org/people/j_soundeffects/sounds/636511/
+
+wood creaking 
+
+https://freesound.org/people/dheming/sounds/177779/
+
+Power on noise 1
+
+https://freesound.org/people/Beetlemuse/sounds/614898/
+
+Power on noise 2
+
+https://freesound.org/people/wildweasel/sounds/39028/
+
+Power on noise 3
+
+https://freesound.org/people/ezwider/sounds/134741/
+
+Power on noise 4
+
+https://freesound.org/people/penisshit/sounds/501154/
+
+Robot Reaction 1
+
+https://freesound.org/people/ScreamStudio/sounds/397253/
+
+Robot Reaction 2
+
+https://freesound.org/people/avreference/sounds/607900/
+
+Robot Analyzing
+
+https://freesound.org/people/tim.kahn/sounds/83337/
+
+Radio Nosie 1
+
+https://freesound.org/people/GowlerMusic/sounds/262267/
+
+Radio Noise 2
+
+https://freesound.org/people/harveyjnz/sounds/337700/
+
+Radio Noise 3
+
+https://freesound.org/people/NebulousRoyale/sounds/343740/
+
+Winning bag
+
+https://freesound.org/people/rhodesmas/sounds/320672/
