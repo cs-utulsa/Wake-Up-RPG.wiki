@@ -82,3 +82,7 @@ https://freesound.org/people/malle99/sounds/384187/
 Optimistic background music
 
 https://freesound.org/people/tictac9/sounds/527770/
+
+Robot Talk 1
+
+https://freesound.org/people/freedomfightervictor/sounds/390531/
