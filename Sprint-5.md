@@ -2,6 +2,11 @@
 
 ## Sprint 5 Task List
 
+**Frontend Goals:**
+* Goal 1
+
+**Backend Goals**
+* Goal 1
 
 ## Sprint 5 Presentation
 
