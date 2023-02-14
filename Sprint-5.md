@@ -3,10 +3,14 @@
 ## Sprint 5 Task List
 
 **Frontend Goals:**
-* Goal 1
+* Pilar: Finish maze, edit day 1 and change the quotation marks, day 5 if I can
+* Josh: Mini game assets for the motorcycle and send the art work to the group
+* Kami: documentation, finish the library and field backgrounds and send Pilar a list of the options for the expressions of the characters
 
 **Backend Goals**
-* Goal 1
+* Aidan: crane game, finish dialogue program and reset script objects
+* Brennan: continue the refactoring and mapping of the code and mixing the safe function 
+* Percy: look for song for the alarm and independent research how to implement the audio into the game
 
 ## Sprint 5 Presentation
 
@@ -28,7 +32,8 @@ insert document link here
 | ------------- | ------------- |  -------------  |
 | background_day3_Library.png  | Content  |  Interior of Library - About to go into the maze |
 | background_day3_LibraryLobby.png  | Content  |  Library entrance way - First get into the building shot |
-| background_day3_FileRoom.png  | Content  |  Library entrance way - First get into the building shot |
+| background_day3_FileRoom.png  | Content  |  Ending area for the mini game where the blue prints and secret documents are stored |
+| background_day4_Field-01.png | Content | Beginning Screen for Day 4 to show the junk yard field where we're supposed to collect and compile parts |
 
 
 ## Minigame Assets
