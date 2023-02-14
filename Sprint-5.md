@@ -22,3 +22,8 @@ insert document link here
 | Library_Asset.jpg  | Content  |  filler description |
 
 ## Minigame Assets
+
+| Name  | Image | Description |
+| ------------- | ------------- |  -------------  |
+| Environment.jpg  | Content  |  what is the asset |
+| Library_Asset.jpg  | Content  |  filler description |
