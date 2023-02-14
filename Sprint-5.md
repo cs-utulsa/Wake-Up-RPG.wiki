@@ -26,8 +26,10 @@ insert document link here
 
 | Name  | Image | Description |
 | ------------- | ------------- |  -------------  |
-| Environment.jpg  | Content  |  what is the asset |
-| Library_Asset.jpg  | Content  |  filler description |
+| background_day3_Library.png  | Content  |  Interior of Library - About to go into the maze |
+| background_day3_LibraryLobby.png  | Content  |  Library entrance way - First get into the building shot |
+| background_day3_FileRoom.png  | Content  |  Library entrance way - First get into the building shot |
+
 
 ## Minigame Assets
 
