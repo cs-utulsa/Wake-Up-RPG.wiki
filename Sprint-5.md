@@ -40,5 +40,8 @@
 
 | Name  | Image | Description |
 | ------------- | ------------- |  -------------  |
-| Environment.jpg  | Content  |  what is the asset |
-| Library_Asset.jpg  | Content  |  filler description |
+| Minigame_Maze_Corner.jpg | Content  |  Corner Piece of Maze Construction - Connects to Wall and Door |
+| Minigame_Maze_Wall.jpg | Content  |  Wall Piece of Maze Construction - Connects to Door and Corner |
+| Minigame_Maze_WallNoDoor.jpg | Content  |  Wall Piece of Maze Construction with No Door - Connects to Corner |
+| Minigame-Maze-Blueprint.jpg | Content  |  Collectable asset blueprint of motorcycle |
+| Minigame_Maze_Full.jpg | Content  |  Completed image of a constructed maze room |
