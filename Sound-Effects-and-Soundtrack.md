@@ -20,6 +20,10 @@ losing
 
 https://freesound.org/people/Smukey9/sounds/415376/
 
+Item pickup
+
+https://freesound.org/people/TreasureSounds/sounds/332629/
+
 
 
 * Day-1:
@@ -89,6 +93,8 @@ Optimistic background music
 
 https://freesound.org/people/tictac9/sounds/527770/
 
+
+
 * Day-2:
 
 Robot Talk 1
@@ -106,10 +112,6 @@ https://freesound.org/people/MATRIXXX_/sounds/658264/
 Robot Talk 4
 
 https://freesound.org/people/MATRIXXX_/sounds/658265/
-
-Item pickup
-
-https://freesound.org/people/TreasureSounds/sounds/332629/
 
 Videogame music 1
 
