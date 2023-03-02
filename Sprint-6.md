@@ -14,3 +14,21 @@
 * Percy: implement audio to unity
 * Josh: finish motorcycle assets and forest assets
 * Pilar: write day 4, create forest maze and do the library maze in unity
+
+## Environmental Assets
+
+| Name  | Image | Description |
+| ------------- | ------------- |  -------------  |
+| background_day4_Field-02.png | Content | Second Screen for Day 4 to show the junk yard field where we're supposed to collect and compile parts |
+| background_day4_Field-03.png | Content | Third Screen for Day 4 to show the junk yard field and road we'll take to the forest |
+
+
+## Minigame Assets
+
+| Name  | Image | Description |
+| ------------- | ------------- |  -------------  |
+| Minigame_Maze_Corner.jpg | Content  |  Corner Piece of Maze Construction - Connects to Wall and Door |
+| Minigame_Maze_Wall.jpg | Content  |  Wall Piece of Maze Construction - Connects to Door and Corner |
+| Minigame_Maze_WallNoDoor.jpg | Content  |  Wall Piece of Maze Construction with No Door - Connects to Corner |
+| Minigame-Maze-Blueprint.jpg | Content  |  Collectable asset blueprint of motorcycle |
+| Minigame_Maze_Full.jpg | Content  |  Completed image of a constructed maze room |
