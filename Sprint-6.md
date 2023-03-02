@@ -2,6 +2,8 @@
 
 ## Sprint Productivity Tracker
 
+[Productivity - Sprint 6](https://univoftulsa-my.sharepoint.com/:x:/r/personal/kaj4873_utulsa_edu/_layouts/15/Doc.aspx?sourcedoc=%7B77294E97-4AF0-4A70-9254-D780D7FE3538%7D&file=Book.xlsx&wdOrigin=OFFICECOM-WEB.START.SEARCH&ct=1675793453910&action=default&mobileredirect=true&cid=4724cfca-2f6b-4799-bf73-d145c42c558c)
+
 ## Sprint Documents
 
 ## Goals/Task list
