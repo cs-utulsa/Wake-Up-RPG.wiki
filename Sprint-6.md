@@ -14,17 +14,25 @@
 * Aiden: Remerge everything and work out the merge faults, reorganise unity assets and prep maze for Pilar
 * Brennan: work on the save function and implement the day transition with the rest
 * Kami: continue on the environmental and character assets
-* Pilar: do forest maze and make the maze in unity
-* Percy: implement audio to unity
+* Pilar: do forest maze and make the maze in unity, write day 5-6, and create the library maze in unity
+* Percy: implement audio to unity (Days 2 & 3)
 * Josh: finish motorcycle assets and forest assets
-* Pilar: write day 4, create forest maze and do the library maze in unity
 
 ## Environmental Assets
 
-| Name  | Image | Description |
-| ------------- | ------------- |  -------------  |
-| background_day4_Field-02.png | Content | Second Screen for Day 4 to show the junk yard field where we're supposed to collect and compile parts |
-| background_day4_Field-03.png | Content | Third Screen for Day 4 to show the junk yard field and road we'll take to the forest |
+| Name  | Image | Description | Quantity |
+| ------------- | ------------- |  -------------  |  -------------  |
+| background_day4_Field-04.png | Content | Final environment screen to show the road the MC will take to their next destination | 1 |
+| background_day2_Arcade-PrizeSlot.png | Content | Showing prize slot where we will impose the game prize asset in | 1 |
+| background_day3_Library-Fileroom-02.png | Content | Other side of file room where the hologram will appear with plaque showing the mysterious stranger's connection to the library | 1 |
+| background_day5_Forest-01-04.png | Content | Multiple environment screens taking the character at the opening of the forest, through the paths, and to the end and seeing the University in the distance | 4 |
+| background_day6-Labratory01-02.png | Content | Captcha to prevent Roy from coming with the MC and note from the mysterious stranger | 2 |
+
+## Character Assets
+| Name  | Image | Description | Quantity |
+| ------------- | ------------- |  -------------  |  -------------  |
+| Portrait-Roy-[Annoyed, Neutral, Smug, tired, Alarmed] | Content | Finished all of Roys expressions with full color | 5 |
+| portrait-hologram-professional-01-03 | Content | 3 professional talking expressions of hologram student | 3 |
 
 
 ## Minigame Assets
