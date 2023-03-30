@@ -37,10 +37,18 @@
 
 ## Minigame Assets
 
-| Name  | Image | Description |
-| ------------- | ------------- |  -------------  |
-| Minigame_Maze_Corner.jpg | Content  |  Corner Piece of Maze Construction - Connects to Wall and Door |
-| Minigame_Maze_Wall.jpg | Content  |  Wall Piece of Maze Construction - Connects to Door and Corner |
-| Minigame_Maze_WallNoDoor.jpg | Content  |  Wall Piece of Maze Construction with No Door - Connects to Corner |
-| Minigame-Maze-Blueprint.jpg | Content  |  Collectable asset blueprint of motorcycle |
-| Minigame_Maze_Full.jpg | Content  |  Completed image of a constructed maze room |
+| Name  | Image | Description | Quantity|
+| ------------- | ------------- |  -------------  |  -------------  |
+| Minigame_Maze_Corner.jpg | Content  |  Corner Piece of Maze Construction - Connects to Wall and Door | 1 |
+| Minigame_Maze_Wall.jpg | Content  |  Wall Piece of Maze Construction - Connects to Door and Corner | 1 |
+| Minigame_Maze_WallNoDoor.jpg | Content  |  Wall Piece of Maze Construction with No Door - Connects to Corner | 1 |
+| Minigame-Maze-Blueprint.jpg | Content  |  Collectable asset blueprint of motorcycle | 2 |
+| Minigame_Maze_Full.jpg | Content  |  Completed image of a constructed maze room | 1 |
+| Minigame_Motorcycle_FrontCover.jpg | Content  |  Motorcycle Front Wheel Cover | 1 |
+| Minigame_Motorcycle_RearWheel.jpg | Content  |  Motorcycle Back Wheel | 1 |
+| Minigame_Motorcycle_Seat.jpg | Content  |  Motorcycle Seat | 1 |
+| Minigame_Motorcycle_Exhaust.jpg | Content  |  Motorcycle Exhaust | 1 |
+| Minigame_Motorcycle_Engine.jpg | Content  |  Motorcycle Engine | 1 |
+| Minigame_Motorcycle_Minigame_Motorcycle_Connector.jpg | Content  |  Motorcycle Connector | 1 |
+| Minigame_Motorcycle_HandleBars.jpg | Content  |  Motorcycle Handle Bars | 1 |
+| Minigame_Motorcycle_FrontWheel | Content  |  Motorcycle Front Wheel | 1 |
