@@ -183,9 +183,55 @@ https://freesound.org/people/rhodesmas/sounds/320672/
 
 * Day-3 
 
-Sigh
+Sigh 1
 
 https://freesound.org/people/wjtaylor/sounds/265249/
 
 * Day-4
+
+Motor sound 1
+
+https://freesound.org/people/scivirus/sounds/435730/
+
+Motor sound 2
+
+https://freesound.org/people/ThaisMontanariCabral/sounds/182742/
+
+sigh 2
+
+https://freesound.org/people/bogenseeberg/sounds/568925/
+
+* Day-5 
+
+walk through forest 1
+
+https://freesound.org/people/Magnesus/sounds/449652/
+
+walk through forest 2
+
+https://freesound.org/people/NachtmahrTV/sounds/553227/
+
+walk through forest 3
+
+https://freesound.org/people/SamirBhumbla/sounds/355075/
+
+walk through forest 4
+
+https://freesound.org/people/FunkyFilms/sounds/344199/
+
+walk through forest 5
+
+https://freesound.org/people/NachtmahrTV/sounds/618113/
+
+surprise 1
+
+https://freesound.org/people/poderarcano/sounds/408644/
+
+surprise 2
+
+https://freesound.org/people/poderarcano/sounds/408643/
+
+surprise 3
+
+https://freesound.org/people/Leoctiurs/sounds/428227/
 
