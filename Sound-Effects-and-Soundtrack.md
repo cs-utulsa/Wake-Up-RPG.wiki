@@ -187,6 +187,10 @@ Sigh 1
 
 https://freesound.org/people/wjtaylor/sounds/265249/
 
+Nervous breathe
+
+https://freesound.org/people/Leoctiurs/sounds/428227/
+
 * Day-4
 
 Motor sound 1
